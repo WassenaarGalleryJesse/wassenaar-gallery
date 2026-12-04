@@ -2,6 +2,34 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-04-f_52598692",
+      "date": "2026-12-04",
+      "pieces": [
+        {
+          "id": "f_52598692",
+          "title": "Dutch Arts & Crafts Brass Lantern Pendant with Original Cathedral Glass",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/archivesE/upload/f_23413/f_525986921792166026329/51e51a2a-7ed6-42b0-a0bb-a175d8a87fc6/IMG_9891_bg_processed.jpeg"
+        }
+      ],
+      "image": "posts/2026-12-04-f_52598692.jpg",
+      "reel": true
+    },
+    {
+      "id": "2026-11-26-f_52597612",
+      "date": "2026-11-26",
+      "pieces": [
+        {
+          "id": "f_52597612",
+          "title": "Arts & Crafts Mosaic Glass & Hammered Iron Pendant Light Early 20th Century",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/archivesE/upload/f_23413/f_525976121792164070926/c8ea7a2e-72bb-4456-b8fb-52e8f0c3a0bf/IMG_9851_bg_processed.jpeg"
+        }
+      ],
+      "image": "posts/2026-11-26-f_52597612.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-11-23-f_52762472",
       "date": "2026-11-23",
       "pieces": [
