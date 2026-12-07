@@ -1,0 +1,34 @@
+/* Privacy and terms pages: one readable column on the site's paper. */
+.legal {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: calc(var(--gutter) * 1.5) var(--gutter) calc(var(--gutter) * 2);
+  color: var(--ink);
+}
+.legal__home {
+  display: inline-block;
+  margin-bottom: 2.5rem;
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.legal__home em { font-style: italic; }
+.legal h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1;
+  margin: 0 0 0.5rem;
+}
+.legal__date { color: var(--ink-3); font-size: 0.9rem; margin: 0 0 2rem; }
+.legal h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.45rem;
+  margin: 2.25rem 0 0.5rem;
+}
+.legal p, .legal li { font-family: var(--sans); font-size: 1rem; line-height: 1.6; color: var(--ink-2); }
+.legal ul { padding-left: 1.2rem; }
+.legal a { color: var(--accent); }
+.legal__foot { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); font-size: 0.9rem; }
