@@ -2,6 +2,19 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-08-f_51102162",
+      "date": "2026-12-08",
+      "pieces": [
+        {
+          "id": "f_51102162",
+          "title": "1920s Bronze Art Deco Chandelier with Six Large Alabaster Shades 9.3\" Diam.",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/rare-1920s-bronze-art-deco-chandelier-with-six-large-alabaster-shades-93-diam-for-sale/f_23413/f_511021621784745287501/f_51102162_1784745288151_bg_processed.jpg"
+        }
+      ],
+      "reel": true
+    },
+    {
       "id": "2026-12-04-f_52598692",
       "date": "2026-12-04",
       "pieces": [
