@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>TikTok connection · Wassenaar Gallery</title>
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/legal.css">
+</head>
+<body>
+  <main class="legal">
+    <a class="legal__home" href="/">Wassenaar <em>Gallery</em></a>
+    <h1>TikTok connection</h1>
+    <p>This page completes the login for Wassenaar Gallery's internal planning tool. It only works for our own team.</p>
+    <div id="result"><p>No login code on this page.</p></div>
+    <p><a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a></p>
+  </main>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var code = params.get("code");
+      var error = params.get("error_description") || params.get("error");
+      var result = document.getElementById("result");
+      // Remove the code from the address bar and history straight away.
+      if (code || error) history.replaceState(null, "", location.pathname);
+      if (error) {
+        result.innerHTML = "<p>TikTok did not connect: <span id=\"err\"></span></p>";
+        document.getElementById("err").textContent = error;
+        return;
+      }
+      if (!code) return;
+      result.innerHTML =
+        "<p>Copy this code into the planner (<code>pnpm social auth tiktok --code …</code>). It works once and only for a few minutes.</p>" +
+        "<pre id=\"code\" style=\"white-space:pre-wrap;word-break:break-all;background:#fff;padding:12px;border-radius:4px\"></pre>" +
+        "<p><button type=\"button\" id=\"copy\">Copy code</button></p>";
+      document.getElementById("code").textContent = code;
+      document.getElementById("copy").addEventListener("click", function (event) {
+        navigator.clipboard.writeText(code).then(function () { event.target.textContent = "Copied"; });
+      });
+    })();
+  </script>
+</body>
+</html>
