@@ -43,6 +43,11 @@
   </header>
 
   <main>
+    <!-- The pieces in today's Instagram stories come first: a story says "link in profile". -->
+    <section class="ig-stories" data-stories hidden aria-labelledby="ig-stories-title">
+      <h2 class="eyebrow" id="ig-stories-title">In today's stories</h2>
+      <ul class="ig-grid" data-stories-grid></ul>
+    </section>
     <h2 class="visually-hidden">Posts</h2>
     <ul class="ig-grid" data-grid aria-busy="true"></ul>
     <p class="ig-empty" data-empty hidden>

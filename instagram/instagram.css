@@ -373,3 +373,12 @@
   line-height: 1.6;
   color: var(--ink-3);
 }
+
+/* Today's story pieces, above the grid. */
+.ig-stories {
+  max-width: var(--ig-max);
+  margin: 0 auto 1.5rem;
+}
+.ig-stories .eyebrow {
+  margin: 0 0 0.75rem;
+}
