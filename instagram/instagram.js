@@ -42,6 +42,11 @@ const CURRENCY = (() => {
 })();
 const priceFormat = new Intl.NumberFormat("en-GB", { style: "currency", currency: CURRENCY, currencyDisplay: "narrowSymbol", maximumFractionDigits: 0 });
 
+// The pieces in today's Instagram stories, from the posting service: a story can't carry a link,
+// so it points here and these pieces come first. Listing ids only.
+const STORIES_URL = "https://hw-invoicing-review.archive-invoicing-review.workers.dev/public/social/stories.json";
+let STORY_IDS = [];
+
 let POSTS = [];
 let FEED = null; // data/listings.json, once loaded
 let BY_ID = new Map();
@@ -148,6 +153,26 @@ function render() {
   drawn = next;
   grid.removeAttribute("aria-busy");
   $("[data-empty]").hidden = POSTS.length > 0;
+}
+
+// Today's story pieces, as one-piece tiles above the grid. A piece is drawn once its photo is
+// known (from a post, or from the collection once it has loaded); a sold one is left out.
+function renderStories() {
+  const known = new Map();
+  for (const post of POSTS) for (const p of piecesOf(post)) if (!known.has(p.id)) known.set(p.id, p);
+  const tiles = STORY_IDS.map((id) => {
+    const live = BY_ID.get(id);
+    const ref = known.get(id) || { id };
+    const piece = { ...ref, ...(live || {}), photo: live?.images?.[0] || ref.photo, title: live?.title || ref.title || "" };
+    if (FEED && (!live || live.sold)) return "";
+    if (!piece.photo) return "";
+    return `<li><a class="ig-tile" href="${esc(pieceHref(piece))}" data-post="story" data-piece="${esc(id)}" aria-label="${esc(piece.title || "View this piece")}">
+      <img src="${esc(imgUrl(piece.photo, 480))}" alt="" loading="eager" decoding="async">
+      ${piece.title ? `<span class="ig-tile__caption" aria-hidden="true">${esc(piece.title)}</span>` : ""}
+    </a></li>`;
+  }).filter(Boolean);
+  $("[data-stories-grid]").innerHTML = tiles.join("");
+  $("[data-stories]").hidden = tiles.length === 0;
 }
 
 // ---------------------------------------------------------------- sheet (posts with several pieces)
@@ -265,12 +290,23 @@ async function start() {
   if (history.state?.igSheet) syncSheetWithHistory(); // back from a piece that was opened from a sheet
   track();
 
+  // Never holds up the grid: without it the page is as before.
+  const stories = fetch(STORIES_URL)
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d) => {
+      STORY_IDS = (d?.pieces || []).map((p) => p?.listingId).filter((id) => /^f_\d+$/.test(String(id)));
+      renderStories();
+    })
+    .catch(() => {});
+
   FEED = await fetch("/data/listings.json")
     .then((r) => (r.ok ? r.json() : null))
     .catch(() => null);
   if (!FEED) return; // the grid keeps working; sold pieces simply aren't marked
   BY_ID = new Map(FEED.items.map((i) => [i.id, i]));
   render();
+  await stories;
+  renderStories();
   if (sheetPost) fillSheet(sheetPost);
 }
 
