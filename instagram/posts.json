@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-11-f_53264452",
+      "date": "2026-12-11",
+      "pieces": [
+        {
+          "id": "f_53264452",
+          "title": "European Art Deco Brass Chandelier with Four Opal Glass Disc Shades",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/archivesE/upload/f_23413/f_532644521795366827247/3a212c01-cc9c-4ba2-bb3e-6bfd8e303039/IMG_1945_bg_processed.jpeg"
+        }
+      ],
+      "image": "posts/2026-12-11-f_53264452.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-10-f_49929452",
       "date": "2026-12-10",
       "pieces": [
