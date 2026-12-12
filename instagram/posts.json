@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-12-f_47412652",
+      "date": "2026-12-12",
+      "pieces": [
+        {
+          "id": "f_47412652",
+          "title": "Super Design Pendant Light with Sculptural Artistry Alabaster Shade",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/super-design-pendant-light-with-stunning-sculptural-artistry-alabaster-shade-for-sale/f_23413/f_474126521762456293404/f_47412652_1762456294506_bg_processed.jpg"
+        }
+      ],
+      "image": "posts/2026-12-12-f_47412652.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-11-f_53264452",
       "date": "2026-12-11",
       "pieces": [
