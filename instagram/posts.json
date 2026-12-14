@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-14-f_53346972",
+      "date": "2026-12-14",
+      "pieces": [
+        {
+          "id": "f_53346972",
+          "title": "Extra Large D. 21.7Ø\" and Design White & Black Alabaster Chandelier",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/archivesE/upload/f_23413/f_533469721795803609865/d39c65e5-712b-4c81-98db-68192ed99ee9/IMG_2073_bg_processed.jpeg"
+        }
+      ],
+      "image": "posts/2026-12-14-f_53346972.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-13-f_47453062",
       "date": "2026-12-13",
       "pieces": [
