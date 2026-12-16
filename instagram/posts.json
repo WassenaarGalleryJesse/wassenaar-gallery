@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-16-f_46598132",
+      "date": "2026-12-16",
+      "pieces": [
+        {
+          "id": "f_46598132",
+          "title": "Antique & Extra Large 23.6 Ø Alabaster Dish Shade Pendant with Rope ca1920",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/antique-stunning-extra-large-236-alabaster-dish-shade-pendant-w-rope-ca1920-for-sale/f_23413/f_465981321757442745686/f_46598132_1757442746758_bg_processed.jpg"
+        }
+      ],
+      "image": "posts/2026-12-16-f_46598132.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-15-f_47207622",
       "date": "2026-12-15",
       "pieces": [
