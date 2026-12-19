@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-19-f_47926032",
+      "date": "2026-12-19",
+      "pieces": [
+        {
+          "id": "f_47926032",
+          "title": "Art Deco Enameled with Vibrant Colors Glass Pendant Light by Loys Lucha",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/art-deco-octagonal-enameled-w-vibrant-colors-glass-pendant-light-by-loys-lucha-for-sale/f_23413/f_479260321765306020350/f_47926032_1765306021416_bg_processed.jpg"
+        }
+      ],
+      "image": "posts/2026-12-19-f_47926032.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-18-f_51550192",
       "date": "2026-12-18",
       "pieces": [
