@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-20-f_36890872",
+      "date": "2026-12-20",
+      "pieces": [
+        {
+          "id": "f_36890872",
+          "title": "Antique Hand Carved Phoenix & Dragon with Large Mirror Side Table Entry Hall Stand",
+          "room": "mirrors",
+          "photo": "https://a.1stdibscdn.com/antique-hand-carved-phoenix-dragon-w-large-mirror-side-table-entry-hall-stand-for-sale/1121189/f_368908721699583616356/36890872_datamatics.jpeg"
+        }
+      ],
+      "image": "posts/2026-12-20-f_36890872.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-19-f_47926032",
       "date": "2026-12-19",
       "pieces": [
