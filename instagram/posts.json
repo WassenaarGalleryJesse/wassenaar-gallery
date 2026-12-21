@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-21-f_44837242",
+      "date": "2026-12-21",
+      "pieces": [
+        {
+          "id": "f_44837242",
+          "title": "Art Deco Hand Carved & Layered Alabaster Pendant Light / Chandelier",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/exceptional-art-deco-hand-carved-layered-alabaster-pendant-light-for-sale/f_23413/f_448372421746049275600/f_44837242_1746049276498_bg_processed.jpg"
+        }
+      ],
+      "image": "posts/2026-12-21-f_44837242.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-20-f_36890872",
       "date": "2026-12-20",
       "pieces": [
