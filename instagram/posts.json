@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-23-f_33474092",
+      "date": "2026-12-23",
+      "pieces": [
+        {
+          "id": "f_33474092",
+          "title": "Good Size 1920s Art Deco Alabaster Pendant, Colorful & Great Shape",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/good-size-1920s-art-deco-alabaster-pendant-colorful-great-timeless-shape-for-sale/f_23413/f_334740921679695617816/f_33474092_1679695618798_bg_processed.jpg"
+        }
+      ],
+      "image": "posts/2026-12-23-f_33474092.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-22-f_47043202",
       "date": "2026-12-22",
       "pieces": [
