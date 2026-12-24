@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-24-f_53622712",
+      "date": "2026-12-24",
+      "pieces": [
+        {
+          "id": "f_53622712",
+          "title": "Rare White & Black Moon-Like Alabaster Art Deco Pendant with Rope Chain",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/archivesE/upload/f_23413/f_536227121797097522078/5ed3e1b9-78a1-4b29-bf0d-83f98f1b1b19/IMG_2950_bg_processed.jpeg"
+        }
+      ],
+      "image": "posts/2026-12-24-f_53622712.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-23-f_33474092",
       "date": "2026-12-23",
       "pieces": [
