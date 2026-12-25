@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-25-f_52075682",
+      "date": "2026-12-25",
+      "pieces": [
+        {
+          "id": "f_52075682",
+          "title": "Sculptural Murano Glass Lunar Surface Flush Mount, Italy, 4-Light",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/archivesE/upload/f_23413/f_520756821789726270388/fae7cd5b-4359-4a93-a1d0-34b2b89d97ba/IMG_8620_bg_processed.jpeg"
+        }
+      ],
+      "image": "posts/2026-12-25-f_52075682.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-24-f_53622712",
       "date": "2026-12-24",
       "pieces": [
