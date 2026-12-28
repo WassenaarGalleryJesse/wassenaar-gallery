@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-28-f_48022102",
+      "date": "2026-12-28",
+      "pieces": [
+        {
+          "id": "f_48022102",
+          "title": "Antique Neoclassical Alabaster Pendant Light with Greek Key Detailing",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/antique-neoclassical-alabaster-pendant-light-w-greek-key-detailing-circa-1920-for-sale/f_23413/f_480221021765910993099/f_48022102_1765910993966_bg_processed.jpg"
+        }
+      ],
+      "image": "posts/2026-12-28-f_48022102.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-27-f_47547692",
       "date": "2026-12-27",
       "pieces": [
