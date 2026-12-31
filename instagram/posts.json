@@ -2,6 +2,20 @@
   "_note": "Posts on wassenaargallery.com/instagram, newest first by date. Add them with: node private/instagram-post.mjs add <photo> <1stDibs links or f_ ids>. pieces holds 1stDibs ids; the title, category and first photo are kept so the grid draws at once and a sold piece can still be named. image is optional: without it the tile shows the first piece's photo. link (optional) sends the tile somewhere else.",
   "posts": [
     {
+      "id": "2026-12-31-f_47946382",
+      "date": "2026-12-31",
+      "pieces": [
+        {
+          "id": "f_47946382",
+          "title": "Large & Colorful Alabaster & Bronze Chandelier Pendant Light",
+          "room": "lighting",
+          "photo": "https://a.1stdibscdn.com/large-beautiful-timeless-colorful-alabaster-bronze-chandelier-pendant-light-for-sale/f_23413/f_479463821765406507632/f_47946382_1765406508464_bg_processed.jpg"
+        }
+      ],
+      "image": "posts/2026-12-31-f_47946382.jpg",
+      "reel": true
+    },
+    {
       "id": "2026-12-30-f_46128732",
       "date": "2026-12-30",
       "pieces": [
